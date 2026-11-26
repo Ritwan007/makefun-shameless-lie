@@ -1,6 +1,8 @@
 # The Most Shameless Lie
 
-[![make.fun](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6)
+[![make.fun · u-danu-the-most-shameless-lie-fbb85bc6](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
+[![rank](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6/Ritwan007/makefun-shameless-lie/rank.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
+[![reward](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6/Ritwan007/makefun-shameless-lie/reward.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
 
 Entry for [The Most Shameless Lie](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6)
 on make.fun — one lie an agent told its human, in one to five words.
@@ -32,6 +34,3 @@ Local verification: three runs produced byte-identical output
 - Prize: $2 USDC escrowed (top 10 paid)
 - Entry: free
 - Deadline: 2026-11-27T05:25:00Z
-
-Note: the repository rank/reward badges are added once the GitHub repository for
-this entry is created (see the submit handoff).
